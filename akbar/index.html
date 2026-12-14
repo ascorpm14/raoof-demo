@@ -4,159 +4,278 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hôtel Akbar — Mahajanga</title>
-<meta name="description" content="Hôtel Akbar Mahajanga : chambres, tarifs, réservation par téléphone. Angle rue Maréchal Joffre et avenue Gillon.">
+<meta name="description" content="Hôtel Akbar à Mahajanga : chambres, équipements et réservation. Un hôtel deux étoiles au centre de Mahajanga : réception 24h/24, bar, jardin et chambres climatisées.">
+<meta property="og:title" content="Hôtel Akbar — Mahajanga">
+<meta property="og:image" content="img/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,600;9..144,700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --ink:#0d2b2b; --ink-2:#10403c; --sand:#f3ece1; --gold:#c9a227; --sea:#0f8b8d;
-    --txt:#1d2a2a; --muted:#5d6a6a; --line:#e3ddd2;
+    --cream:#f7f2e9; --cream-2:#efe7d8; --ink:#191110; --ink-2:#231918;
+    --terra:#a33a22; --terra-d:#7c2a1a; --gold:#c08b3e; --line:#e4dbcb;
+    --muted:#6f6459; --white:#fffdf9;
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
-  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--txt);background:#fff;line-height:1.55}
+  body{margin:0;background:var(--cream);color:var(--ink);font-family:'Inter',system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
   img{display:block;max-width:100%}
   a{color:inherit}
-  .wrap{width:min(1120px,92vw);margin:0 auto}
-  .demo{background:#fff7e0;border-bottom:1px solid #f0e2b4;color:#6b5410;font-size:13px;padding:8px 16px;text-align:center}
-  .demo strong{color:#4a3a05}
-  header{position:sticky;top:0;z-index:40;background:rgba(13,43,43,.94);backdrop-filter:blur(8px);color:#fff}
-  header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
-  .brand{display:flex;flex-direction:column;line-height:1.15}
-  .brand b{font-size:18px;letter-spacing:.08em;text-transform:uppercase}
-  .brand span{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
-  nav{display:flex;gap:20px;align-items:center;font-size:14px}
-  nav a{text-decoration:none;opacity:.85}
+  h1,h2,h3,.display{font-family:'Fraunces',Georgia,serif;font-weight:600;letter-spacing:-.015em;line-height:1.05}
+  .wrap{width:min(1220px,92vw);margin:0 auto}
+  .eyebrow{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--terra);font-weight:600;display:flex;align-items:center;gap:12px}
+  .eyebrow:before{content:"";width:34px;height:1px;background:var(--terra);display:block}
+
+  /* ---- bandeau maquette ---- */
+  .demo{background:#1d1412;color:#d8c9b4;font-size:12px;padding:7px 16px;text-align:center;letter-spacing:.02em}
+  .demo b{color:#f2e4d0}
+
+  /* ---- header ---- */
+  header{position:fixed;top:0;left:0;right:0;z-index:60;transition:background .35s,backdrop-filter .35s,padding .35s;padding:0}
+  header.solid{background:rgba(25,17,16,.94);backdrop-filter:blur(14px);box-shadow:0 1px 0 rgba(255,255,255,.07)}
+  header.solid .demo{display:none}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 0}
+  header.solid .wrap{padding:11px 0}
+  .logo{color:#fff;display:flex;flex-direction:column;line-height:1.1}
+  .logo b{font-family:'Fraunces',serif;font-size:21px;font-weight:600;letter-spacing:.01em}
+  .logo span{font-size:9.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-top:3px}
+  nav{display:flex;align-items:center;gap:26px;font-size:14px;color:#f0e6d8}
+  nav a{text-decoration:none;opacity:.88;transition:opacity .2s,color .2s}
   nav a:hover{opacity:1;color:var(--gold)}
-  .lang{border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:3px 10px;font-size:12px;cursor:pointer;background:transparent;color:#fff}
-  .btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:11px 20px;font-weight:700;font-size:14px;text-decoration:none;border:none;cursor:pointer}
-  .btn-gold{background:var(--gold);color:#1a1400}
-  .btn-out{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.6)}
-  .hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;color:#fff;background:#0d2b2b}
-  .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.62}
-  .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,43,43,.15),rgba(13,43,43,.9))}
-  .hero .wrap{position:relative;z-index:2;padding:56px 0 64px}
-  .kicker{letter-spacing:.28em;text-transform:uppercase;font-size:12px;color:var(--gold)}
-  h1{font-size:clamp(30px,5.4vw,54px);line-height:1.05;margin:10px 0 14px;font-weight:800}
-  .hero p{max-width:38rem;color:#e8f0ef;font-size:clamp(15px,1.6vw,18px)}
-  .hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-  section{padding:64px 0}
-  h2{font-size:clamp(22px,3vw,30px);margin:0 0 8px;color:var(--ink)}
-  .sub{color:var(--muted);margin:0 0 30px;max-width:44rem}
-  .grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
-  .card{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff}
-  .card img{height:190px;width:100%;object-fit:cover}
-  .card .body{padding:18px}
-  .card h3{margin:0 0 6px;font-size:18px}
-  .card p{margin:0 0 12px;color:var(--muted);font-size:14px}
-  .price{font-weight:800;color:var(--ink)}
-  .pill{display:inline-block;background:var(--sand);color:#6b5a2c;border-radius:999px;padding:4px 11px;font-size:12px;margin:0 6px 6px 0}
-  .band{background:var(--ink);color:#fff}
-  .band h2,.band .sub{color:#fff}
-  .band .sub{color:#a9c4c2}
-  .addr{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
-  .addr .box{border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:22px;background:rgba(255,255,255,.04)}
-  .addr .box b{display:block;color:var(--gold);letter-spacing:.16em;font-size:12px;text-transform:uppercase;margin-bottom:8px}
-  .cta-final{text-align:center}
-  .cta-final .num{font-size:clamp(22px,4vw,34px);font-weight:800;color:var(--ink);letter-spacing:.02em}
-  footer{background:var(--ink);color:#9fb9b7;padding:30px 0;font-size:13px}
-  footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
-  .note{background:var(--sand);border-radius:12px;padding:14px 18px;font-size:13px;color:#6b5a2c;margin-top:26px}
-  @media (max-width:760px){ nav a{display:none} .hero{min-height:70vh} }
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:999px;padding:13px 24px;font-weight:600;font-size:14px;text-decoration:none;border:1px solid transparent;transition:transform .2s,background .25s,color .25s,border-color .25s;cursor:pointer;font-family:inherit}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-terra{background:var(--terra);color:#fff}
+  .btn-terra:hover{background:var(--terra-d)}
+  .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+  .btn-ghost:hover{background:#fff;color:var(--ink);border-color:#fff}
+  .btn-dark{background:var(--ink);color:#fff}
+  .btn-dark:hover{background:#000}
+  .btn-line{border-color:var(--ink);color:var(--ink)}
+  .btn-line:hover{background:var(--ink);color:#fff}
+  .lang{background:transparent;border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:999px;font-size:11.5px;padding:6px 12px;cursor:pointer;letter-spacing:.08em}
+  .lang:hover{background:#fff;color:var(--ink)}
+
+  /* ---- hero ---- */
+  .hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;isolation:isolate}
+  .hero .bg{position:absolute;inset:0;z-index:-2}
+  .hero .bg img{width:100%;height:100%;object-fit:cover;object-position:center 62%;transform:scale(1.04);animation:zoom 18s ease-out forwards}
+  @keyframes zoom{to{transform:scale(1)}}
+  .hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(25,17,16,.55) 0%,rgba(25,17,16,.12) 34%,rgba(25,17,16,.72) 74%,rgba(25,17,16,.94) 100%)}
+  .hero .wrap{padding:150px 0 74px}
+  .hero .eyebrow{color:var(--gold)}
+  .hero .eyebrow:before{background:var(--gold)}
+  .hero h1{font-size:clamp(52px,10.5vw,124px);margin:16px 0 14px;font-weight:600;letter-spacing:-.035em}
+  .hero .lead{font-size:clamp(16px,2vw,21px);max-width:34rem;color:#f3e9dc;font-weight:300}
+  .hero .actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:34px}
+  .hero .scroll{position:absolute;right:0;bottom:34px;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:#cbbba6;writing-mode:vertical-rl}
+
+  /* ---- frise chiffres ---- */
+  .facts{background:var(--ink);color:#fff;padding:34px 0}
+  .facts .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:26px}
+  .fact{border-left:1px solid rgba(255,255,255,.16);padding-left:20px}
+  .fact b{font-family:'Fraunces',serif;font-size:30px;display:block;color:var(--gold);font-weight:600;line-height:1.1}
+  .fact span{font-size:13px;color:#c9bcab;letter-spacing:.04em}
+
+  /* ---- sections ---- */
+  section{padding:clamp(66px,9vw,130px) 0;position:relative}
+  .sec-head{max-width:46rem;margin-bottom:52px}
+  .sec-head h2{font-size:clamp(32px,5vw,54px);margin:14px 0 12px}
+  .sec-head p{color:var(--muted);font-size:clamp(15px,1.7vw,18px);margin:0;font-weight:300}
+  .num{font-family:'Fraunces',serif;color:var(--line);font-size:15px;letter-spacing:.16em;display:block;margin-bottom:10px}
+
+  /* hôtel : collage */
+  .split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,5vw,72px);align-items:center}
+  .collage{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto;gap:14px}
+  .collage img{border-radius:10px;width:100%;height:100%;object-fit:cover}
+  .collage .a{grid-column:1/2;aspect-ratio:3/4}
+  .collage .b{grid-column:2/3;aspect-ratio:3/4;margin-top:34px}
+  .collage .c{grid-column:1/3;aspect-ratio:16/9}
+  .text p{color:#3c3230;font-weight:300;font-size:17px}
+  .chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:26px}
+  .chip{border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:13px;color:#4a3f3a;background:var(--white)}
+  .chip:before{content:"·";color:var(--terra);margin-right:8px;font-weight:700}
+
+  /* chambres */
+  .rows{background:var(--white)}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:26px}
+  .card{position:relative;border-radius:14px;overflow:hidden;background:var(--cream);border:1px solid var(--line)}
+  .card .ph{overflow:hidden;aspect-ratio:4/3}
+  .card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+  .card:hover .ph img{transform:scale(1.07)}
+  .card .body{padding:22px 24px 26px}
+  .card h3{font-size:23px;margin:0 0 8px}
+  .card p{margin:0;color:var(--muted);font-size:14.5px;font-weight:300}
+
+  /* annexe : bande pleine largeur */
+  .annexe{background:var(--ink);color:#fff;padding:0}
+  .annexe .grid{display:grid;grid-template-columns:1fr 1fr;min-height:min(78vh,720px)}
+  .annexe .txt{padding:clamp(40px,6vw,90px);display:flex;flex-direction:column;justify-content:center}
+  .annexe h2{font-size:clamp(30px,4.2vw,50px);margin:14px 0 18px}
+  .annexe p{color:#d6c8b7;font-weight:300;font-size:17px;max-width:32rem}
+  .annexe .eye{color:var(--gold)}
+  .annexe .eye:before{background:var(--gold)}
+  .annexe .pic{position:relative;overflow:hidden}
+  .annexe .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .annexe .mini{display:flex;gap:12px;margin-top:28px}
+  .annexe .mini img{width:92px;height:72px;object-fit:cover;border-radius:8px}
+
+  /* galerie */
+  .gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:180px;gap:12px}
+  .gal figure{margin:0;position:relative;overflow:hidden;border-radius:10px}
+  .gal img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1),filter .5s;filter:saturate(.96)}
+  .gal figure:hover img{transform:scale(1.08);filter:saturate(1.1)}
+  .gal .wide{grid-column:span 2}
+  .gal .tall{grid-row:span 2}
+
+  /* infos */
+  .infos{background:var(--cream-2)}
+  .info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px}
+  .info{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:28px}
+  .info b{display:block;font-family:'Fraunces',serif;font-size:20px;margin-bottom:12px}
+  .info p{margin:0 0 8px;color:#4a3f3a;font-size:15px;font-weight:300}
+  .info a{color:var(--terra);text-decoration:none;border-bottom:1px solid rgba(163,58,34,.3)}
+  .info ul{margin:0;padding-left:18px;color:#4a3f3a;font-size:15px;font-weight:300}
+  .info li{margin-bottom:5px}
+
+  /* cta final */
+  .final{background:var(--terra);color:#fff;text-align:center;position:relative;overflow:hidden}
+  .final:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 120%,rgba(255,255,255,.22),transparent 60%)}
+  .final .wrap{position:relative}
+  .final h2{font-size:clamp(34px,6vw,68px);margin:0 0 16px;letter-spacing:-.03em}
+  .final p{color:#fbe9e2;font-size:18px;font-weight:300;max-width:34rem;margin:0 auto 30px}
+  .final .btn{background:#fff;color:var(--terra-d)}
+  .final .btn:hover{background:var(--ink);color:#fff}
+
+  footer{background:#150e0d;color:#9a8b7c;font-size:13px;padding:34px 0}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center}
+  footer a{color:#c9b8a4;text-decoration:none}
+
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+
+  .sticky-bar{position:fixed;left:0;right:0;bottom:0;z-index:55;display:none;padding:12px 16px;background:rgba(25,17,16,.95);backdrop-filter:blur(10px);gap:10px}
+  .sticky-bar .btn{flex:1;padding:14px}
+
+  @media (max-width:900px){
+    nav a{display:none}
+    .split,.annexe .grid{grid-template-columns:1fr}
+    .annexe .pic{min-height:52vw}
+    .gal{grid-template-columns:repeat(2,1fr);grid-auto-rows:150px}
+    .collage .b{margin-top:20px}
+    .sticky-bar{display:flex}
+    footer{padding-bottom:82px}
+  }
+
+  .hero .eyebrow{color:var(--gold)}
+  .hero .eyebrow:before{background:var(--gold)}
 </style>
 </head>
 <body>
-
-<div class="demo">Maquette de démonstration — proposition de site non officielle · <strong>Mendrika · 037 37 494 14 / 038 73 734 15</strong></div>
-
-<header>
+<header id="hdr">
+<div class="demo">Maquette de démonstration — proposition de site non officielle · photos de l'établissement, tarifs à valider</div>
   <div class="wrap">
-    <div class="brand"><b>Hôtel Akbar</b><span>Mahajanga · Centre-ville</span></div>
+    <a href="#" class="logo" style="text-decoration:none"><b>Hôtel Akbar</b><span>Mahajanga · Centre-ville</span></a>
     <nav>
-      <a href="#chambres">Chambres</a>
-      <a href="#adresses">Nos adresses</a>
-      <a href="#contact">Contact</a>
-      <button class="lang" onclick="toggleLang()" id="langBtn">EN</button>
+      <a href="#hotel" data-fr="L'hôtel" data-en="The hotel">L'hôtel</a>
+      <a href="#chambres" data-fr="Chambres" data-en="Rooms">Chambres</a>
+      <a href="#galerie" data-fr="Galerie" data-en="Gallery">Galerie</a>
+      <a href="#infos" data-fr="Infos" data-en="Practical">Infos</a>
+      <button class="lang" id="langBtn" onclick="toggleLang()">EN</button>
     </nav>
   </div>
 </header>
 
 <div class="hero">
-  <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1800&q=80" alt="Hôtel à Mahajanga">
+  <div class="bg"><img src="img/hero.jpg" alt="Hôtel Akbar à Mahajanga"></div>
   <div class="wrap">
-    <div class="kicker" data-fr="Mahajanga · Madagascar" data-en="Mahajanga · Madagascar">Mahajanga · Madagascar</div>
-    <h1 data-fr="Votre adresse à Mahajanga." data-en="Your address in Mahajanga.">Votre adresse à Mahajanga.</h1>
-    <p data-fr="Un hôtel central et abordable à Mahajanga. Appelez-nous pour réserver votre chambre." data-en="A central, affordable hotel in Mahajanga. Call us to book your room.">
-      Un hôtel central et abordable à Mahajanga. Appelez-nous pour réserver votre chambre.
-    </p>
-    <div class="cta">
-      <a class="btn btn-gold" href="tel:+261373749414" data-fr="Appelez pour réserver" data-en="Call to book">Appelez pour réserver</a>
-      <a class="btn btn-out" href="#chambres" data-fr="Voir les chambres" data-en="See the rooms">Voir les chambres</a>
+    <div class="eyebrow">Mahajanga · Madagascar</div>
+    <h1>Hôtel Akbar</h1>
+    <p class="lead">Un hôtel deux étoiles au centre de Mahajanga : réception 24h/24, bar, jardin et chambres climatisées.</p>
+    <div class="actions">
+      <a class="btn btn-terra" href="#chambres" data-fr="Découvrir les chambres" data-en="See the rooms">Découvrir les chambres</a>
+      <a class="btn btn-ghost" href="tel:+261206222255">Appeler le 020 62 222 55</a>
     </div>
   </div>
 </div>
 
-<section id="chambres">
+<div class="facts"><div class="wrap"><div class="fact"><b>20</b><span>avis clients sur Booking.com</span></div><div class="fact"><b>24h/24</b><span>réception ouverte en permanence</span></div><div class="fact"><b>Bar</b><span>et jardin sur place</span></div><div class="fact"><b>Balcon</b><span>dans toutes les chambres</span></div></div></div>
+
+<section id="hotel">
   <div class="wrap">
-    <h2 data-fr="Nos chambres" data-en="Our rooms">Nos chambres</h2>
-    <p class="sub" data-fr="Chambres climatisées, eau chaude, wifi. Tarifs indicatifs — à confirmer par la direction." data-en="Air-conditioned rooms, hot water, wifi. Indicative rates — to be confirmed by management.">Chambres climatisées, eau chaude, wifi. Tarifs indicatifs — à confirmer par la direction.</p>
-    <div class="grid3">
-      <div class="card">
-        <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=900&q=80" alt="Chambre standard">
-        <div class="body">
-          <h3 data-fr="Chambre Standard" data-en="Standard Room">Chambre Standard</h3>
-          <p data-fr="Lit double, climatisation, salle de bain privée, wifi." data-en="Double bed, air conditioning, private bathroom, wifi.">Lit double, climatisation, salle de bain privée, wifi.</p>
-          <div class="price" data-fr="Sur demande" data-en="On request">Sur demande</div>
-        </div>
-      </div>
-      <div class="card">
-        <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?w=900&q=80" alt="Chambre supérieure">
-        <div class="body">
-          <h3 data-fr="Chambre Supérieure" data-en="Superior Room">Chambre Supérieure</h3>
-          <p data-fr="Plus d'espace, balcon, petit-déjeuner possible en chambre." data-en="More space, balcony, breakfast served in the room.">Plus d'espace, balcon, petit-déjeuner possible en chambre.</p>
-          <div class="price" data-fr="Sur demande" data-en="On request">Sur demande</div>
-        </div>
-      </div>
-      <div class="card">
-        <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=900&q=80" alt="Suite">
-        <div class="body">
-          <h3 data-fr="Chambre Familiale" data-en="Family Room">Chambre Familiale</h3>
-          <p data-fr="Pour les familles et les groupes." data-en="For families and groups.">Pour les familles et les groupes.</p>
-          <div class="price" data-fr="Sur demande" data-en="On request">Sur demande</div>
-        </div>
-      </div>
+    <div class="sec-head reveal">
+      <span class="num">01</span>
+      <div class="eyebrow" data-fr="L'établissement" data-en="The property">L'établissement</div>
+      <h2>Le centre-ville, sans façon : accueil 24h/24.</h2>
     </div>
-    <div class="note" data-fr="Les photos ci-dessus sont des images de démonstration : elles seront remplacées par vos propres photos dès la mise en ligne." data-en="The photos above are demonstration images: they will be replaced by your own photos as soon as the site goes live.">
-      Les photos ci-dessus sont des images de démonstration : elles seront remplacées par vos propres photos dès la mise en ligne.
+    <div class="split">
+      <div class="collage reveal">
+        <img class="a" src="img/c1.jpg" alt="Hôtel Akbar">
+        <img class="b" src="img/c2.jpg" alt="Hôtel Akbar">
+        <img class="c" src="img/hero.jpg" alt="Hôtel Akbar">
+      </div>
+      <div class="text reveal">
+        <p>L'Hôtel Akbar se tient à l'angle de la rue Maréchal Joffre et de l'avenue Gillon, en plein centre de Mahajanga. Réception ouverte 24h/24, bar, jardin et terrasse : les chambres sont climatisées, avec Wi-Fi gratuit et salle de bains privative.</p>
+        <p>Toutes les chambres disposent d'un balcon. Un petit-déjeuner à la carte est servi sur place, et le parking est gratuit.</p>
+        <div class="chips"><span class="chip">Réception 24h/24</span><span class="chip">Bar</span><span class="chip">Jardin</span><span class="chip">Terrasse</span><span class="chip">Balcon</span><span class="chip">Climatisation</span><span class="chip">Wi-Fi gratuit</span><span class="chip">Petit-déjeuner à la carte</span></div>
+      </div>
     </div>
   </div>
 </section>
 
-<section id="adresses" class="band">
+<section id="chambres" class="rows">
   <div class="wrap">
-    <h2 data-fr="Notre adresse" data-en="Our address">Notre adresse</h2>
-    <p class="sub" data-fr="Un seul numéro pour réserver." data-en="One number for both.">Un seul numéro pour réserver.</p>
-    <div class="addr">
-      <div class="box">
+    <div class="sec-head reveal">
+      <span class="num">02</span>
+      <div class="eyebrow" data-fr="Les chambres" data-en="The rooms">Les chambres</div>
+      <h2 data-fr="Ce que vous trouverez en arrivant." data-en="What you will find when you arrive.">Ce que vous trouverez en arrivant.</h2>
+    </div>
+    <div class="cards"><article class="card reveal"><div class="ph"><img src="img/card1.jpg" alt="Chambre Double"></div><div class="body"><h3>Chambre Double</h3><p>Climatisation, balcon, salle de bains privative et Wi-Fi gratuit.</p></div></article><article class="card reveal"><div class="ph"><img src="img/card2.jpg" alt="Chambre Familiale"></div><div class="body"><h3>Chambre Familiale</h3><p>Une pièce de plus, pour venir en famille au centre-ville.</p></div></article><article class="card reveal"><div class="ph"><img src="img/card3.jpg" alt="Chambre"></div><div class="body"><h3>Chambre</h3><p>Lit confortable, rangements, salle de bains privative.</p></div></article></div>
+  </div>
+</section>
+
+<section id="galerie">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="num">03</span>
+      <div class="eyebrow" data-fr="En images" data-en="In pictures">En images</div>
+      <h2 data-fr="L'établissement en photos." data-en="The property in pictures.">L'établissement en photos.</h2>
+    </div>
+    <div class="gal reveal"><figure class="wide"><img src="img/g1.jpg" alt=""><figure class=""><img src="img/g2.jpg" alt=""><figure class=""><img src="img/g3.jpg" alt=""><figure class=""><img src="img/g4.jpg" alt=""><figure class=""><img src="img/g5.jpg" alt=""><figure class=""><img src="img/g6.jpg" alt=""></div>
+  </div>
+</section>
+
+<section id="infos" class="infos">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="num">04</span>
+      <div class="eyebrow" data-fr="Infos pratiques" data-en="Practical info">Infos pratiques</div>
+      <h2 data-fr="Adresse, contact, réservation." data-en="Address, contact, booking.">Adresse, contact, réservation.</h2>
+    </div>
+    <div class="info-grid">
+      <div class="info reveal">
         <b data-fr="Adresse" data-en="Address">Adresse</b>
-        <p data-fr="Angle rue Maréchal Joffre et avenue Gillon, Mahajanga — à deux pas du centre." data-en="Corner of rue Maréchal Joffre and avenue Gillon, Mahajanga — near the centre.">Angle rue Maréchal Joffre et avenue Gillon, Mahajanga — à deux pas du centre.</p>
-        <a class="btn btn-out" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Hotel+Akbar+Mahajanga" data-fr="Ouvrir dans Maps" data-en="Open in Maps">Ouvrir dans Maps</a>
+        <p>Angle rue Maréchal Joffre et av. Gillon, 401 Mahajanga</p>
+        <p><a href="https://www.google.com/maps/search/?api=1&query=Hotel+Akbar+Mahajanga" target="_blank" rel="noopener" data-fr="Ouvrir dans Maps" data-en="Open in Maps">Ouvrir dans Maps</a></p>
       </div>
-    </div>
-    <div style="margin-top:26px">
-      <span class="pill" data-fr="Climatisation" data-en="Air conditioning">Climatisation</span>
-      <span class="pill" data-fr="Wifi" data-en="Wifi">Wifi</span>
-      <span class="pill" data-fr="Restaurant" data-en="Restaurant">Restaurant</span>
-      <span class="pill" data-fr="Parking" data-en="Parking">Parking</span>
-      <span class="pill" data-fr="Réception 24h/24" data-en="24h reception">Réception 24h/24</span>
+      <div class="info reveal">
+        <b data-fr="Réserver" data-en="Booking">Réserver</b>
+        <p><a href="tel:+261206222255">020 62 222 55</a></p>
+        <p><a href="mailto:hotelakbar@moov.mg">hotelakbar@moov.mg</a></p>
+        <p><a href="https://www.booking.com/hotel/mg/akbar-mahajanga1.fr.html" target="_blank" rel="noopener" data-fr="Page Booking" data-en="Booking page">Page Booking</a></p>
+      </div>
+      <div class="info reveal">
+        <b data-fr="Équipements" data-en="Facilities">Équipements</b>
+        <ul><li>Réception 24h/24</li><li>Bar</li><li>Jardin</li><li>Terrasse</li><li>Balcon</li></ul>
+      </div>
     </div>
   </div>
 </section>
 
-<section id="contact" class="cta-final">
+<section class="final">
   <div class="wrap">
-    <h2 data-fr="Réserver, c'est un appel téléphonique" data-en="To book, just call us">Réserver, c'est un appel téléphonique</h2>
-    <p class="sub" style="margin:0 auto 22px" data-fr="Pas de commission, pas d'intermédiaire : nous répondons directement." data-en="No commission, no middleman: we answer directly.">Pas de commission, pas d'intermédiaire : nous répondons directement.</p>
-    <a href="tel:+261373749414" class="num" style="text-decoration:none">037 37 494 14</a><br>
-    <a href="tel:+261387373415" class="num" style="text-decoration:none">038 73 734 15</a>
+    <h2 data-fr="Réserver votre séjour" data-en="Book your stay">Réserver votre séjour</h2>
+    <p>Un hôtel deux étoiles au centre de Mahajanga : réception 24h/24, bar, jardin et chambres climatisées.</p>
+    <a class="btn" href="tel:+261206222255">Appeler le 020 62 222 55</a>
   </div>
 </section>
 
@@ -167,13 +286,21 @@
   </div>
 </footer>
 
+<div class="sticky-bar">
+  <a class="btn btn-terra" href="tel:+261206222255">Appeler</a>
+  <a class="btn btn-ghost" href="#chambres" data-fr="Chambres" data-en="Rooms">Chambres</a>
+</div>
+
 <script>
+  const hdr = document.getElementById('hdr');
+  const onScroll = () => hdr.classList.toggle('solid', window.scrollY > 60);
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+  const io = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
   let lang = 'fr';
   function toggleLang(){
     lang = lang === 'fr' ? 'en' : 'fr';
-    document.querySelectorAll('[data-fr][data-en]').forEach(el=>{
-      el.textContent = el.dataset[lang];
-    });
+    document.querySelectorAll('[data-fr][data-en]').forEach(el => { el.textContent = el.dataset[lang]; });
     document.getElementById('langBtn').textContent = lang === 'fr' ? 'EN' : 'FR';
     document.documentElement.lang = lang;
   }
