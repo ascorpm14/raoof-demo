@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hôtel Tropicana — Mahajanga</title>
+<meta name="description" content="Hôtel Tropicana Mahajanga : chambres, restaurant, réservation par téléphone. Mangarivotra, Mahajanga 401.">
+<style>
+  :root{
+    --ink:#0d2b2b; --ink-2:#10403c; --sand:#f3ece1; --gold:#c9a227; --sea:#0f8b8d;
+    --txt:#1d2a2a; --muted:#5d6a6a; --line:#e3ddd2;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--txt);background:#fff;line-height:1.55}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  .wrap{width:min(1120px,92vw);margin:0 auto}
+  .demo{background:#fff7e0;border-bottom:1px solid #f0e2b4;color:#6b5410;font-size:13px;padding:8px 16px;text-align:center}
+  .demo strong{color:#4a3a05}
+  header{position:sticky;top:0;z-index:40;background:rgba(13,43,43,.94);backdrop-filter:blur(8px);color:#fff}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+  .brand{display:flex;flex-direction:column;line-height:1.15}
+  .brand b{font-size:18px;letter-spacing:.08em;text-transform:uppercase}
+  .brand span{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+  nav{display:flex;gap:20px;align-items:center;font-size:14px}
+  nav a{text-decoration:none;opacity:.85}
+  nav a:hover{opacity:1;color:var(--gold)}
+  .lang{border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:3px 10px;font-size:12px;cursor:pointer;background:transparent;color:#fff}
+  .btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:11px 20px;font-weight:700;font-size:14px;text-decoration:none;border:none;cursor:pointer}
+  .btn-gold{background:var(--gold);color:#1a1400}
+  .btn-out{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.6)}
+  .hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;color:#fff;background:#0d2b2b}
+  .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.62}
+  .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,43,43,.15),rgba(13,43,43,.9))}
+  .hero .wrap{position:relative;z-index:2;padding:56px 0 64px}
+  .kicker{letter-spacing:.28em;text-transform:uppercase;font-size:12px;color:var(--gold)}
+  h1{font-size:clamp(30px,5.4vw,54px);line-height:1.05;margin:10px 0 14px;font-weight:800}
+  .hero p{max-width:38rem;color:#e8f0ef;font-size:clamp(15px,1.6vw,18px)}
+  .hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+  section{padding:64px 0}
+  h2{font-size:clamp(22px,3vw,30px);margin:0 0 8px;color:var(--ink)}
+  .sub{color:var(--muted);margin:0 0 30px;max-width:44rem}
+  .grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+  .card{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff}
+  .card img{height:190px;width:100%;object-fit:cover}
+  .card .body{padding:18px}
+  .card h3{margin:0 0 6px;font-size:18px}
+  .card p{margin:0 0 12px;color:var(--muted);font-size:14px}
+  .price{font-weight:800;color:var(--ink)}
+  .pill{display:inline-block;background:var(--sand);color:#6b5a2c;border-radius:999px;padding:4px 11px;font-size:12px;margin:0 6px 6px 0}
+  .band{background:var(--ink);color:#fff}
+  .band h2,.band .sub{color:#fff}
+  .band .sub{color:#a9c4c2}
+  .addr{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
+  .addr .box{border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:22px;background:rgba(255,255,255,.04)}
+  .addr .box b{display:block;color:var(--gold);letter-spacing:.16em;font-size:12px;text-transform:uppercase;margin-bottom:8px}
+  .cta-final{text-align:center}
+  .cta-final .num{font-size:clamp(22px,4vw,34px);font-weight:800;color:var(--ink);letter-spacing:.02em}
+  footer{background:var(--ink);color:#9fb9b7;padding:30px 0;font-size:13px}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
+  .note{background:var(--sand);border-radius:12px;padding:14px 18px;font-size:13px;color:#6b5a2c;margin-top:26px}
+  @media (max-width:760px){ nav a{display:none} .hero{min-height:70vh} }
+</style>
+</head>
+<body>
+
+<div class="demo">Maquette de démonstration — proposition de site non officielle · <strong>Mendrika · 037 37 494 14 / 038 73 734 15</strong></div>
+
+<header>
+  <div class="wrap">
+    <div class="brand"><b>Hôtel Tropicana</b><span>Mahajanga · Mangarivotra</span></div>
+    <nav>
+      <a href="#chambres">Chambres</a>
+      <a href="#adresses">Nos adresses</a>
+      <a href="#contact">Contact</a>
+      <button class="lang" onclick="toggleLang()" id="langBtn">EN</button>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1800&q=80" alt="Hôtel à Mahajanga">
+  <div class="wrap">
+    <div class="kicker" data-fr="Mahajanga · Madagascar" data-en="Mahajanga · Madagascar">Mahajanga · Madagascar</div>
+    <h1 data-fr="Votre adresse à Mahajanga." data-en="Your address in Mahajanga.">Votre adresse à Mahajanga.</h1>
+    <p data-fr="Chambres et restaurant en plein centre de Mahajanga. Appelez-nous pour réserver votre chambre." data-en="Rooms and restaurant in the heart of Mahajanga. Call us to book your room.">
+      Chambres et restaurant en plein centre de Mahajanga. Appelez-nous pour réserver votre chambre.
+    </p>
+    <div class="cta">
+      <a class="btn btn-gold" href="tel:+261373749414" data-fr="Appelez pour réserver" data-en="Call to book">Appelez pour réserver</a>
+      <a class="btn btn-out" href="#chambres" data-fr="Voir les chambres" data-en="See the rooms">Voir les chambres</a>
+    </div>
+  </div>
+</div>
+
+<section id="chambres">
+  <div class="wrap">
+    <h2 data-fr="Nos chambres" data-en="Our rooms">Nos chambres</h2>
+    <p class="sub" data-fr="Chambres climatisées, eau chaude, wifi. Tarifs indicatifs — à confirmer par la direction." data-en="Air-conditioned rooms, hot water, wifi. Indicative rates — to be confirmed by management.">Chambres climatisées, eau chaude, wifi. Tarifs indicatifs — à confirmer par la direction.</p>
+    <div class="grid3">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=900&q=80" alt="Chambre standard">
+        <div class="body">
+          <h3 data-fr="Chambre Standard" data-en="Standard Room">Chambre Standard</h3>
+          <p data-fr="Lit double, climatisation, salle de bain privée, wifi." data-en="Double bed, air conditioning, private bathroom, wifi.">Lit double, climatisation, salle de bain privée, wifi.</p>
+          <div class="price" data-fr="Sur demande" data-en="On request">Sur demande</div>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?w=900&q=80" alt="Chambre supérieure">
+        <div class="body">
+          <h3 data-fr="Chambre Supérieure" data-en="Superior Room">Chambre Supérieure</h3>
+          <p data-fr="Plus d'espace, balcon, petit-déjeuner possible en chambre." data-en="More space, balcony, breakfast served in the room.">Plus d'espace, balcon, petit-déjeuner possible en chambre.</p>
+          <div class="price" data-fr="Sur demande" data-en="On request">Sur demande</div>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=900&q=80" alt="Suite">
+        <div class="body">
+          <h3 data-fr="Chambre Familiale" data-en="Family Room">Chambre Familiale</h3>
+          <p data-fr="Idéale pour les familles et les séjours de groupe." data-en="Ideal for families and group stays.">Idéale pour les familles et les séjours de groupe.</p>
+          <div class="price" data-fr="Sur demande" data-en="On request">Sur demande</div>
+        </div>
+      </div>
+    </div>
+    <div class="note" data-fr="Les photos ci-dessus sont des images de démonstration : elles seront remplacées par vos propres photos dès la mise en ligne." data-en="The photos above are demonstration images: they will be replaced by your own photos as soon as the site goes live.">
+      Les photos ci-dessus sont des images de démonstration : elles seront remplacées par vos propres photos dès la mise en ligne.
+    </div>
+  </div>
+</section>
+
+<section id="adresses" class="band">
+  <div class="wrap">
+    <h2 data-fr="Notre adresse" data-en="Our address">Notre adresse</h2>
+    <p class="sub" data-fr="Un seul numéro pour réserver." data-en="One number for both.">Un seul numéro pour réserver.</p>
+    <div class="addr">
+      <div class="box">
+        <b data-fr="Adresse" data-en="Address">Adresse</b>
+        <p data-fr="Rue Administrateur Lacaze, Mangarivotra, Mahajanga 401 — au centre-ville, avec restaurant." data-en="Rue Administrateur Lacaze, Mangarivotra, Mahajanga 401 — town centre, with restaurant.">Rue Administrateur Lacaze, Mangarivotra, Mahajanga 401 — au centre-ville, avec restaurant.</p>
+        <a class="btn btn-out" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Hotel+Tropicana+Mahajanga" data-fr="Ouvrir dans Maps" data-en="Open in Maps">Ouvrir dans Maps</a>
+      </div>
+    </div>
+    <div style="margin-top:26px">
+      <span class="pill" data-fr="Climatisation" data-en="Air conditioning">Climatisation</span>
+      <span class="pill" data-fr="Wifi" data-en="Wifi">Wifi</span>
+      <span class="pill" data-fr="Restaurant" data-en="Restaurant">Restaurant</span>
+      <span class="pill" data-fr="Parking" data-en="Parking">Parking</span>
+      <span class="pill" data-fr="Réception 24h/24" data-en="24h reception">Réception 24h/24</span>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="cta-final">
+  <div class="wrap">
+    <h2 data-fr="Réserver, c'est un appel téléphonique" data-en="To book, just call us">Réserver, c'est un appel téléphonique</h2>
+    <p class="sub" style="margin:0 auto 22px" data-fr="Pas de commission, pas d'intermédiaire : nous répondons directement." data-en="No commission, no middleman: we answer directly.">Pas de commission, pas d'intermédiaire : nous répondons directement.</p>
+    <a href="tel:+261373749414" class="num" style="text-decoration:none">037 37 494 14</a><br>
+    <a href="tel:+261387373415" class="num" style="text-decoration:none">038 73 734 15</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© Hôtel Tropicana — Mahajanga</span>
+    <span>Maquette non officielle · proposition par Mendrika</span>
+  </div>
+</footer>
+
+<script>
+  let lang = 'fr';
+  function toggleLang(){
+    lang = lang === 'fr' ? 'en' : 'fr';
+    document.querySelectorAll('[data-fr][data-en]').forEach(el=>{
+      el.textContent = el.dataset[lang];
+    });
+    document.getElementById('langBtn').textContent = lang === 'fr' ? 'EN' : 'FR';
+    document.documentElement.lang = lang;
+  }
+</script>
+</body>
+</html>
