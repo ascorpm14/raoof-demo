@@ -29,17 +29,15 @@
 
   /* ---- bandeau maquette ---- */
   .demo{background:#1d1412;color:#d8c9b4;font-size:12px;padding:7px 16px;text-align:center;letter-spacing:.02em}
-  .demo b{color:#f2e4d0}
 
   /* ---- header ---- */
   header{position:fixed;top:0;left:0;right:0;z-index:60;transition:background .35s,backdrop-filter .35s,padding .35s;padding:0}
   header.solid{background:rgba(25,17,16,.94);backdrop-filter:blur(14px);box-shadow:0 1px 0 rgba(255,255,255,.07)}
-  header.solid .demo{display:none}
   header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 0}
   header.solid .wrap{padding:11px 0}
   .logo{color:#fff;display:flex;flex-direction:column;line-height:1.1}
-  .logo b{font-family:'Fraunces',serif;font-size:21px;font-weight:600;letter-spacing:.01em}
-  .logo span{font-size:9.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-top:3px}
+  .logo b{font-family:'Fraunces',serif;font-size:21px;font-weight:600;letter-spacing:.01em;display:block;line-height:1.2}
+  .logo span{font-size:9px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-top:7px;display:block;line-height:1}
   nav{display:flex;align-items:center;gap:26px;font-size:14px;color:#f0e6d8}
   nav a{text-decoration:none;opacity:.88;transition:opacity .2s,color .2s}
   nav a:hover{opacity:1;color:var(--gold)}
@@ -171,7 +169,6 @@
 <body>
 
 <header id="hdr">
-<div class="demo">Maquette de démonstration — proposition de site non officielle · photos de l'établissement, tarifs à valider</div>
   <div class="wrap">
     <a href="#" class="logo" style="text-decoration:none">
       <b>Raoof Hôtel</b><span>&amp; Annexe Grand Pavois</span>
@@ -206,7 +203,8 @@
     <div class="fact"><b>2</b><span data-fr="adresses à Mahajanga" data-en="addresses in Mahajanga">adresses à Mahajanga</span></div>
     <div class="fact"><b>36</b><span data-fr="avis clients sur Booking.com" data-en="guest reviews on Booking.com">avis clients sur Booking.com</span></div>
     <div class="fact"><b>Wi-Fi</b><span data-fr="gratuit dans tout l'établissement" data-en="free throughout the property">gratuit dans tout l'établissement</span></div>
-    <div class="fact"><b>14</b><span data-fr="chambres, capacité 31 personnes — établissement agréé depuis 2016" data-en="rooms, 31 guests — licensed since 2016">chambres, capacité 31 personnes — établissement agréé depuis 2016</span></div>
+    <div class="fact"><b>14</b><span data-fr="chambres · capacité 31 personnes" data-en="rooms · 31 guests">chambres · capacité 31 personnes</span></div>
+    <div class="fact"><b>2016</b><span data-fr="établissement agréé" data-en="licensed property">établissement agréé</span></div>
   </div>
 </div>
 
@@ -220,8 +218,8 @@
     <div class="split">
       <div class="collage reveal">
         <img class="a" src="img/lobby.jpg" alt="Réception du Raoof Hôtel">
-        <img class="b" src="img/resto.jpg" alt="Salle de restaurant">
-        <img class="c" src="img/gal-1.jpg" alt="Chambre du Raoof Hôtel">
+        <img class="b" src="img/gal-1.jpg" alt="Chambre du Raoof Hôtel">
+        <img class="c" src="img/resto.jpg" alt="Salle de restaurant">
       </div>
       <div class="text reveal">
         <p data-fr="Le Raoof Hôtel se trouve rue M. Rauffast, au cœur de Mahajanga. Vous y trouvez une salle de sport, une terrasse, une connexion Wi-Fi gratuite dans tout l'établissement et un parking privé gratuit." data-en="Raoof Hotel is on rue M. Rauffast, in the heart of Mahajanga. On site: a gym, a terrace, free Wi-Fi throughout and free private parking.">Le Raoof Hôtel se trouve rue M. Rauffast, au cœur de Mahajanga. Vous y trouvez une salle de sport, une terrasse, une connexion Wi-Fi gratuite dans tout l'établissement et un parking privé gratuit.</p>
@@ -281,11 +279,11 @@
       <h2 data-fr="Annexe Grand Pavois" data-en="Grand Pavois Annexe">Annexe Grand Pavois</h2>
       <p data-fr="Jardin, terrasse et chambres avec balcon : certaines ouvrent directement sur la mer. L'annexe se trouve du côté de la plage du Grand Pavois, à quelques minutes du centre." data-en="Garden, terrace and rooms with a balcony: some look straight out to sea. The annexe sits on the Grand Pavois beach side, minutes from the centre.">Jardin, terrasse et chambres avec balcon : certaines ouvrent directement sur la mer. L'annexe se trouve du côté de la plage du Grand Pavois, à quelques minutes du centre.</p>
       <div class="mini">
-        <img src="img/annexe-sea.jpg" alt="Vue sur la mer">
+        <img src="img/annexe-front.jpg" alt="Façade de l'annexe Grand Pavois">
         <img src="img/annexe-room.jpg" alt="Chambre balcon">
       </div>
     </div>
-    <div class="pic"><img src="img/annexe-front.jpg" alt="Façade de l'annexe Grand Pavois"></div>
+    <div class="pic"><img src="img/annexe-balcon.jpg" alt="Chambre avec balcon à l'annexe Grand Pavois"></div>
   </div>
 </section>
 
@@ -303,7 +301,7 @@
       <figure class="tall"><img src="img/annexe-room.jpg" alt="Chambre annexe"></figure>
       <figure><img src="img/room-double.jpg" alt="Chambre double"></figure>
       <figure><img src="img/annexe-front.jpg" alt="Annexe"></figure>
-      <figure class="wide"><img src="img/annexe-sea.jpg" alt="Vue mer"></figure>
+      <figure class="wide"><img src="img/annexe-front.jpg" alt="Annexe Grand Pavois"></figure>
       <figure><img src="img/room-twin.jpg" alt="Chambre deux lits"></figure>
     </div>
   </div>
@@ -344,7 +342,7 @@
 <section class="final">
   <div class="wrap">
     <h2 data-fr="Réserver votre séjour" data-en="Book your stay">Réserver votre séjour</h2>
-    <p data-fr="Réservation par téléphone ou en ligne. Le numéro de la réception et les vrais tarifs en ariary seront insérés à la mise en ligne." data-en="Book by phone or online. The reception number and the real rates in Ariary will be added at launch.">Réservation par téléphone ou en ligne. Le numéro de la réception et les vrais tarifs en ariary seront insérés à la mise en ligne.</p>
+    <p data-fr="L'hôtel en ville rue M. Rauffast, et l'annexe face à la plage du Grand Pavois. Réservation à la réception ou en ligne." data-en="The hotel in town on rue M. Rauffast, and the annexe facing Grand Pavois beach. Book at reception or online.">L'hôtel en ville rue M. Rauffast, et l'annexe face à la plage du Grand Pavois. Réservation à la réception ou en ligne.</p>
     <a class="btn" href="https://www.booking.com/hotel/mg/raoof-mahajanga2.fr.html" target="_blank" rel="noopener" data-fr="Voir la fiche Booking" data-en="See the Booking page">Voir la fiche Booking</a>
   </div>
 </section>
@@ -352,7 +350,7 @@
 <footer>
   <div class="wrap">
     <span>© Raoof Hôtel &amp; Annexe Grand Pavois — Mahajanga</span>
-    <span>Maquette non officielle · proposition par Mendrika</span>
+    <span data-fr="Proposition de site — Mendrika" data-en="Website proposal — Mendrika">Proposition de site — Mendrika</span>
   </div>
 </footer>
 

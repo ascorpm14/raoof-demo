@@ -28,17 +28,15 @@
 
   /* ---- bandeau maquette ---- */
   .demo{background:#1d1412;color:#d8c9b4;font-size:12px;padding:7px 16px;text-align:center;letter-spacing:.02em}
-  .demo b{color:#f2e4d0}
 
   /* ---- header ---- */
   header{position:fixed;top:0;left:0;right:0;z-index:60;transition:background .35s,backdrop-filter .35s,padding .35s;padding:0}
   header.solid{background:rgba(25,17,16,.94);backdrop-filter:blur(14px);box-shadow:0 1px 0 rgba(255,255,255,.07)}
-  header.solid .demo{display:none}
   header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 0}
   header.solid .wrap{padding:11px 0}
   .logo{color:#fff;display:flex;flex-direction:column;line-height:1.1}
-  .logo b{font-family:'Fraunces',serif;font-size:21px;font-weight:600;letter-spacing:.01em}
-  .logo span{font-size:9.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-top:3px}
+  .logo b{font-family:'Fraunces',serif;font-size:21px;font-weight:600;letter-spacing:.01em;display:block;line-height:1.2}
+  .logo span{font-size:9px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-top:7px;display:block;line-height:1}
   nav{display:flex;align-items:center;gap:26px;font-size:14px;color:#f0e6d8}
   nav a{text-decoration:none;opacity:.88;transition:opacity .2s,color .2s}
   nav a:hover{opacity:1;color:var(--gold)}
@@ -172,7 +170,6 @@
 </head>
 <body>
 <header id="hdr">
-<div class="demo">Maquette de démonstration — proposition de site non officielle · photos de l'établissement, tarifs à valider</div>
   <div class="wrap">
     <a href="#" class="logo" style="text-decoration:none"><b>Hôtel Akbar</b><span>Mahajanga · Centre-ville</span></a>
     <nav>
@@ -282,7 +279,7 @@
 <footer>
   <div class="wrap">
     <span>© Hôtel Akbar — Mahajanga</span>
-    <span>Maquette non officielle · proposition par Mendrika</span>
+    <span data-fr="Proposition de site — Mendrika" data-en="Website proposal — Mendrika">Proposition de site — Mendrika</span>
   </div>
 </footer>
 
